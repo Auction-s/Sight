@@ -1,0 +1,12 @@
+# Ignore virtual environment
+cv_env/
+
+# Ignore YOLOv5 repo
+yolov5/
+
+# Ignore model weights
+*.pt
+
+# Ignore Python cache
+__pycache__/
+*.pyc
