@@ -1,59 +1,84 @@
-# Sight
-# Sight 👁️  
-*A Computer Vision Trading Bot Experiment*
+# Sight: Computer Vision Object Detection 👁️
 
-## 📌 Overview
-**Sight** is an experimental project combining **computer vision (CV)** with automated trading concepts.  
-The goal is to explore how AI models can process live visual input (e.g., trading charts, screenshots, or other market visuals) and integrate with a trading strategy for decision-making.
-
-This repository serves as the foundation for experimenting with:
-- Real-time object detection (YOLOv5).
-- Processing trading chart data visually.
-- Automating signal recognition for trading strategies.
-
----
+A practical computer vision project implementing real-time object detection using YOLOv5. This project demonstrates hands-on experience with modern CV pipelines and serves as a foundation for more specialized vision applications.
 
 ## 🚀 Features
-- Real-time object detection using **YOLOv5**.  
-- Scripts for testing detection on screenshots (`test.py`).  
-- Environment isolation (`cv_env`) for clean dependency management.  
-- Modular project structure for future extension into trading automation.  
 
----
+- **Real-time Object Detection:** Identifies common objects (people, animals, vehicles, etc.) using YOLOv5
+- **Image Processing Pipeline:** Handles image input, model inference, and result visualization
+- **Confidence Scoring:** Provides detection confidence levels for each identified object
+- **Modular Architecture:** Clean, extensible codebase for future computer vision projects
 
 ## 🛠️ Tech Stack
-- **Python 3.9+**  
-- **YOLOv5** (object detection)  
-- **OpenCV** (computer vision)  
-- **PyTorch** (deep learning framework)  
 
----
+- **Object Detection:** YOLOv5
+- **Computer Vision:** OpenCV
+- **Deep Learning Framework:** PyTorch
+- **Core Language:** Python 3.9+
 
-## ⚡ Setup
-Clone the repository:
+## 📸 Demonstration
 
-```bash
-git clone https://github.com/Auction-s/Sight.git
-cd Sight
+The YOLOv5 model successfully detects and labels objects in images with confidence scores:
 
-python -m venv cv_env
-source cv_env\Scripts\activate   # on windows
+![Object Detection Example](assets/output_20250916_171708.jpg)
+*YOLOv5 detecting a person (56% confidence) and tie (40% confidence) in test image.*
 
-source cv_env\bin\activate   # on Linux
+## ⚡ Quick Start
 
----
-install dependcies
-pip install -r requirement
+### Installation
 
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Auction-s/Sight.git
+   cd Sight
+   python -m venv cv_env
+# Windows
+cv_env\Scripts\activate
+# Linux/Mac
+source cv_env/bin/activate
+pip install -r requirements.txt
 
+🔬 Technical Implementation
+Core Components
+YOLOv5 Integration: Pre-trained COCO dataset model for general object detection
 
----
-## Reflections
-This project helped me strengthen my understanding of:
-- Using **YOLOv5** and pretrained models for object detection.
-- Working with **OpenCV** for realtime image/Video processing
-- Strcuturing Pyhon projects with virtual environment and clean dependency management
-- Applying computer vision concepts to **Practical use cases** like trading chart analysis
+OpenCV Pipeline: Image loading, processing, and annotation
 
-The journey taught me not just how to make the code run, but also how to think about scaling, maintainability, and real-world applicability of AI tools.
+Confidence Thresholding: Configurable detection sensitivity
 
+Result Visualization: Clean bounding boxes and labels on output images
+
+Detection Capabilities
+The current model can identify 80+ common object categories including:
+
+People, animals, vehicles
+
+Everyday items like ties, chairs, cups
+
+Electronic devices, furniture, food items
+
+📚 Lessons Learned
+Building this computer vision system provided valuable experience with:
+
+Model Deployment: Successfully implemented and tested YOLOv5 for practical object detection
+
+OpenCV Integration: Gained experience with image processing and annotation pipelines
+
+Confidence Interpretation: Learned to evaluate and interpret model confidence scores
+
+Project Setup: Established proper Python project structure with dependency management
+
+Computer Vision Fundamentals: Understood the end-to-end process of object detection systems
+
+🚀 Future Enhancements
+Custom Training: Fine-tune YOLOv5 on domain-specific datasets
+
+Real-time Video: Extend to video streams and webcam input
+
+Web Interface: Create a Streamlit dashboard for easy testing
+
+Performance Optimization: Implement model quantization for faster inference
+
+Multi-model Comparison: Test different object detection architectures
+
+Specialized Applications: Adapt for specific use cases (retail, security, etc.)
